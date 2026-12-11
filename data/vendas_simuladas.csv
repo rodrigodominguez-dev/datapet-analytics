@@ -1,0 +1,1152 @@
+id_venda,data,tipo,categoria,item,quantidade,preco_unitario
+DEMO-00001,2024-01-01,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00001,2024-01-01,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00001,2024-01-01,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00002,2024-01-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00002,2024-01-02,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00003,2024-01-03,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00003,2024-01-03,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00004,2024-01-04,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00005,2024-01-05,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00006,2024-01-06,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00006,2024-01-06,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00007,2024-01-07,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00008,2024-01-08,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00008,2024-01-08,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00009,2024-01-10,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00010,2024-01-11,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00010,2024-01-11,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00011,2024-01-12,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00011,2024-01-12,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00011,2024-01-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00012,2024-01-13,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00012,2024-01-13,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00012,2024-01-13,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00013,2024-01-14,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00013,2024-01-14,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00014,2024-01-15,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00014,2024-01-15,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00015,2024-01-16,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00015,2024-01-16,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00016,2024-01-17,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00016,2024-01-17,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00017,2024-01-19,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00018,2024-01-20,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00018,2024-01-20,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00018,2024-01-20,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00019,2024-01-21,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00019,2024-01-21,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00019,2024-01-21,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00020,2024-01-22,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00020,2024-01-22,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00021,2024-01-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00022,2024-01-24,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00022,2024-01-24,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00022,2024-01-24,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00023,2024-01-25,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00024,2024-01-26,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00025,2024-01-28,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00025,2024-01-28,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00026,2024-02-01,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00027,2024-02-02,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00027,2024-02-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00027,2024-02-02,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00028,2024-02-04,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00028,2024-02-04,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00028,2024-02-04,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00029,2024-02-05,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00029,2024-02-05,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00030,2024-02-07,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00030,2024-02-07,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00031,2024-02-08,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00032,2024-02-10,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00032,2024-02-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00033,2024-02-12,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00033,2024-02-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00034,2024-02-13,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00035,2024-02-15,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00035,2024-02-15,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00036,2024-02-16,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00037,2024-02-18,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00037,2024-02-18,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00037,2024-02-18,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00038,2024-02-20,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00039,2024-02-21,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00039,2024-02-21,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00040,2024-02-23,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00040,2024-02-23,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00040,2024-02-23,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00041,2024-02-24,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00042,2024-02-26,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00043,2024-02-28,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00043,2024-02-28,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00043,2024-02-28,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00044,2024-03-01,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00045,2024-03-02,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00045,2024-03-02,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00045,2024-03-02,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00046,2024-03-03,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00046,2024-03-03,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00046,2024-03-03,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00047,2024-03-04,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00048,2024-03-05,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00048,2024-03-05,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00048,2024-03-05,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00049,2024-03-06,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00049,2024-03-06,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00050,2024-03-07,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00050,2024-03-07,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00050,2024-03-07,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00051,2024-03-08,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00051,2024-03-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00051,2024-03-08,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00052,2024-03-09,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00052,2024-03-09,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00053,2024-03-10,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00053,2024-03-10,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00053,2024-03-10,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00054,2024-03-11,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00054,2024-03-11,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00055,2024-03-12,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00055,2024-03-12,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00056,2024-03-13,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00057,2024-03-15,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00057,2024-03-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00057,2024-03-15,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00058,2024-03-16,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00059,2024-03-17,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00060,2024-03-18,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00060,2024-03-18,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00060,2024-03-18,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00061,2024-03-19,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00062,2024-03-20,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00062,2024-03-20,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00062,2024-03-20,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00063,2024-03-21,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00063,2024-03-21,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00063,2024-03-21,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00064,2024-03-22,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00064,2024-03-22,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00064,2024-03-22,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00065,2024-03-23,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00065,2024-03-23,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00065,2024-03-23,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00066,2024-03-24,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00067,2024-03-25,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00068,2024-03-26,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00068,2024-03-26,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00069,2024-03-28,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00069,2024-03-28,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00069,2024-03-28,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00070,2024-04-01,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00070,2024-04-01,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00071,2024-04-02,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00072,2024-04-03,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00072,2024-04-03,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00072,2024-04-03,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00073,2024-04-04,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00073,2024-04-04,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00074,2024-04-05,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00074,2024-04-05,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00075,2024-04-06,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00075,2024-04-06,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00075,2024-04-06,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00076,2024-04-07,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00076,2024-04-07,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00077,2024-04-08,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00077,2024-04-08,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00078,2024-04-10,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00079,2024-04-11,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00080,2024-04-12,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00081,2024-04-13,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00081,2024-04-13,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00081,2024-04-13,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00082,2024-04-14,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00082,2024-04-14,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00082,2024-04-14,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00083,2024-04-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00083,2024-04-15,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00084,2024-04-16,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00084,2024-04-16,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00084,2024-04-16,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00085,2024-04-17,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00085,2024-04-17,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00085,2024-04-17,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00086,2024-04-19,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00087,2024-04-20,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00088,2024-04-21,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00088,2024-04-21,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00089,2024-04-22,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00089,2024-04-22,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00089,2024-04-22,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00090,2024-04-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00090,2024-04-23,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00090,2024-04-23,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00091,2024-04-24,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00091,2024-04-24,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00092,2024-04-25,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00093,2024-04-26,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00093,2024-04-26,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00093,2024-04-26,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00094,2024-04-28,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00094,2024-04-28,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00095,2024-05-01,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00096,2024-05-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00096,2024-05-02,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00096,2024-05-02,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00097,2024-05-03,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00098,2024-05-05,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00098,2024-05-05,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00099,2024-05-06,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00099,2024-05-06,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00100,2024-05-07,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00100,2024-05-07,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00100,2024-05-07,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00101,2024-05-09,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00101,2024-05-09,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00102,2024-05-10,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00102,2024-05-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00102,2024-05-10,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00103,2024-05-11,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00104,2024-05-13,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00104,2024-05-13,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00104,2024-05-13,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00105,2024-05-14,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00105,2024-05-14,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00105,2024-05-14,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00106,2024-05-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00106,2024-05-15,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00106,2024-05-15,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00107,2024-05-17,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00108,2024-05-18,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00109,2024-05-19,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00109,2024-05-19,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00109,2024-05-19,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00110,2024-05-21,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00110,2024-05-21,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00110,2024-05-21,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00111,2024-05-22,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00111,2024-05-22,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00112,2024-05-23,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00113,2024-05-25,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00114,2024-05-26,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00114,2024-05-26,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00114,2024-05-26,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00115,2024-05-28,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00116,2024-06-01,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00117,2024-06-02,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00117,2024-06-02,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00118,2024-06-03,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00118,2024-06-03,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00119,2024-06-05,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00119,2024-06-05,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00120,2024-06-06,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00121,2024-06-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00122,2024-06-09,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00122,2024-06-09,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00123,2024-06-10,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00124,2024-06-12,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00124,2024-06-12,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00125,2024-06-13,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00125,2024-06-13,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00126,2024-06-15,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00127,2024-06-16,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00128,2024-06-18,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00128,2024-06-18,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00128,2024-06-18,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00129,2024-06-19,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00130,2024-06-20,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00131,2024-06-22,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00132,2024-06-23,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00133,2024-06-25,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00133,2024-06-25,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00134,2024-06-26,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00134,2024-06-26,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00134,2024-06-26,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00135,2024-06-28,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00135,2024-06-28,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00136,2024-07-01,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00136,2024-07-01,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00137,2024-07-01,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00137,2024-07-01,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00138,2024-07-02,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00138,2024-07-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00139,2024-07-03,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00140,2024-07-04,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00140,2024-07-04,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00140,2024-07-04,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00141,2024-07-05,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00141,2024-07-05,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00141,2024-07-05,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00142,2024-07-05,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00142,2024-07-05,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00142,2024-07-05,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00143,2024-07-06,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00143,2024-07-06,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00144,2024-07-07,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00144,2024-07-07,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00144,2024-07-07,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00145,2024-07-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00146,2024-07-09,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00147,2024-07-10,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00147,2024-07-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00147,2024-07-10,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00148,2024-07-10,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00148,2024-07-10,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00149,2024-07-11,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00149,2024-07-11,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00150,2024-07-12,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00151,2024-07-13,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00152,2024-07-14,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00152,2024-07-14,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00153,2024-07-14,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00153,2024-07-14,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00154,2024-07-15,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00154,2024-07-15,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00154,2024-07-15,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00155,2024-07-16,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00155,2024-07-16,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00155,2024-07-16,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00156,2024-07-17,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00156,2024-07-17,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00156,2024-07-17,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00157,2024-07-18,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00158,2024-07-19,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00158,2024-07-19,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00159,2024-07-19,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00160,2024-07-20,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00161,2024-07-21,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00161,2024-07-21,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00161,2024-07-21,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00162,2024-07-22,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00162,2024-07-22,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00162,2024-07-22,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00163,2024-07-23,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00163,2024-07-23,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00164,2024-07-23,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00165,2024-07-24,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00166,2024-07-25,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00166,2024-07-25,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00166,2024-07-25,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00167,2024-07-26,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00167,2024-07-26,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00167,2024-07-26,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00168,2024-07-27,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00168,2024-07-27,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00169,2024-07-28,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00169,2024-07-28,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00170,2024-08-01,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00170,2024-08-01,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00170,2024-08-01,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00171,2024-08-02,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00172,2024-08-03,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00172,2024-08-03,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00173,2024-08-05,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00174,2024-08-06,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00174,2024-08-06,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00174,2024-08-06,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00175,2024-08-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00176,2024-08-09,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00176,2024-08-09,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00176,2024-08-09,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00177,2024-08-10,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00178,2024-08-12,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00178,2024-08-12,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00179,2024-08-13,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00180,2024-08-15,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00180,2024-08-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00180,2024-08-15,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00181,2024-08-16,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00182,2024-08-18,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00183,2024-08-19,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00183,2024-08-19,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00183,2024-08-19,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00184,2024-08-20,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00184,2024-08-20,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00184,2024-08-20,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00185,2024-08-22,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00185,2024-08-22,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00186,2024-08-23,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00186,2024-08-23,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00186,2024-08-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00187,2024-08-25,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00187,2024-08-25,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00187,2024-08-25,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00188,2024-08-26,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00188,2024-08-26,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00188,2024-08-26,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00189,2024-08-28,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00189,2024-08-28,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00190,2024-09-01,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00190,2024-09-01,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00190,2024-09-01,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00191,2024-09-02,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00191,2024-09-02,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00191,2024-09-02,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00192,2024-09-03,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00193,2024-09-04,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00194,2024-09-05,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00194,2024-09-05,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00194,2024-09-05,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00195,2024-09-07,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00195,2024-09-07,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00196,2024-09-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00196,2024-09-08,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00197,2024-09-09,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00197,2024-09-09,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00197,2024-09-09,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00198,2024-09-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00198,2024-09-10,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00198,2024-09-10,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00199,2024-09-12,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00199,2024-09-12,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00199,2024-09-12,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00200,2024-09-13,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00201,2024-09-14,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00201,2024-09-14,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00202,2024-09-15,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00202,2024-09-15,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00202,2024-09-15,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00203,2024-09-16,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00203,2024-09-16,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00204,2024-09-18,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00204,2024-09-18,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00205,2024-09-19,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00205,2024-09-19,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00206,2024-09-20,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00207,2024-09-21,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00207,2024-09-21,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00207,2024-09-21,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00208,2024-09-23,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00209,2024-09-24,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00210,2024-09-25,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00210,2024-09-25,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00211,2024-09-26,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00211,2024-09-26,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00211,2024-09-26,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00212,2024-09-28,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00212,2024-09-28,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00212,2024-09-28,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00213,2024-10-01,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00213,2024-10-01,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00214,2024-10-02,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00215,2024-10-03,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00216,2024-10-04,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00216,2024-10-04,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00216,2024-10-04,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00217,2024-10-05,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00218,2024-10-07,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00218,2024-10-07,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00219,2024-10-08,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00220,2024-10-09,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00220,2024-10-09,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00221,2024-10-10,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00222,2024-10-12,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00222,2024-10-12,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00222,2024-10-12,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00223,2024-10-13,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00223,2024-10-13,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00224,2024-10-14,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00224,2024-10-14,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00225,2024-10-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00226,2024-10-16,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00227,2024-10-18,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00227,2024-10-18,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00228,2024-10-19,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00229,2024-10-20,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00229,2024-10-20,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00230,2024-10-21,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00230,2024-10-21,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00231,2024-10-23,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00231,2024-10-23,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00232,2024-10-24,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00232,2024-10-24,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00233,2024-10-25,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00234,2024-10-26,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00235,2024-10-28,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00235,2024-10-28,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00236,2024-11-01,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00236,2024-11-01,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00236,2024-11-01,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00237,2024-11-02,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00237,2024-11-02,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00237,2024-11-02,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00238,2024-11-03,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00239,2024-11-04,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00240,2024-11-06,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00240,2024-11-06,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00241,2024-11-07,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00241,2024-11-07,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00242,2024-11-08,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00242,2024-11-08,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00243,2024-11-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00244,2024-11-11,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00244,2024-11-11,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00245,2024-11-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00246,2024-11-13,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00246,2024-11-13,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00246,2024-11-13,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00247,2024-11-15,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00247,2024-11-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00248,2024-11-16,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00248,2024-11-16,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00249,2024-11-17,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00249,2024-11-17,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00250,2024-11-19,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00250,2024-11-19,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00251,2024-11-20,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00252,2024-11-21,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00253,2024-11-22,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00253,2024-11-22,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00254,2024-11-24,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00254,2024-11-24,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00254,2024-11-24,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00255,2024-11-25,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00256,2024-11-26,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00257,2024-11-28,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00257,2024-11-28,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00258,2024-12-01,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00258,2024-12-01,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00259,2024-12-01,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00259,2024-12-01,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00259,2024-12-01,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00260,2024-12-02,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00260,2024-12-02,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00260,2024-12-02,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00261,2024-12-03,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00261,2024-12-03,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00261,2024-12-03,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00262,2024-12-04,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00262,2024-12-04,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00262,2024-12-04,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00263,2024-12-05,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00263,2024-12-05,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00264,2024-12-06,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00264,2024-12-06,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00265,2024-12-07,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00265,2024-12-07,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00266,2024-12-08,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00267,2024-12-09,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00267,2024-12-09,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00268,2024-12-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00268,2024-12-10,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00269,2024-12-10,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00269,2024-12-10,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00270,2024-12-11,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00270,2024-12-11,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00271,2024-12-12,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00271,2024-12-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00272,2024-12-13,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00272,2024-12-13,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00273,2024-12-14,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00273,2024-12-14,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00274,2024-12-15,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00274,2024-12-15,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00274,2024-12-15,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00275,2024-12-16,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00276,2024-12-17,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00276,2024-12-17,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00276,2024-12-17,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00277,2024-12-18,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00277,2024-12-18,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00277,2024-12-18,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00278,2024-12-19,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00279,2024-12-19,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00279,2024-12-19,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00279,2024-12-19,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00280,2024-12-20,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00281,2024-12-21,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00281,2024-12-21,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00281,2024-12-21,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00282,2024-12-22,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00283,2024-12-23,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00283,2024-12-23,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00284,2024-12-24,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00285,2024-12-25,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00285,2024-12-25,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00285,2024-12-25,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00286,2024-12-26,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00287,2024-12-27,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00287,2024-12-27,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00287,2024-12-27,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00288,2024-12-28,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00288,2024-12-28,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00288,2024-12-28,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00289,2025-01-01,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00289,2025-01-01,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00290,2025-01-02,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00290,2025-01-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00290,2025-01-02,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00291,2025-01-04,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00292,2025-01-05,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00293,2025-01-07,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00294,2025-01-08,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00294,2025-01-08,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00295,2025-01-10,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00295,2025-01-10,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00296,2025-01-12,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00297,2025-01-13,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00297,2025-01-13,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00297,2025-01-13,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00298,2025-01-15,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00298,2025-01-15,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00299,2025-01-16,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00299,2025-01-16,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00299,2025-01-16,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00300,2025-01-18,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00301,2025-01-20,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00302,2025-01-21,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00303,2025-01-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00303,2025-01-23,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00303,2025-01-23,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00304,2025-01-24,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00304,2025-01-24,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00304,2025-01-24,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00305,2025-01-26,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00305,2025-01-26,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00305,2025-01-26,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00306,2025-01-28,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00306,2025-01-28,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00306,2025-01-28,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00307,2025-02-01,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00307,2025-02-01,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00307,2025-02-01,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00308,2025-02-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00308,2025-02-02,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00308,2025-02-02,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00309,2025-02-03,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00309,2025-02-03,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00310,2025-02-04,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00311,2025-02-05,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00311,2025-02-05,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00312,2025-02-06,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00313,2025-02-08,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00313,2025-02-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00314,2025-02-09,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00315,2025-02-10,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00315,2025-02-10,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00315,2025-02-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00316,2025-02-11,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00316,2025-02-11,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00316,2025-02-11,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00317,2025-02-12,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00317,2025-02-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00317,2025-02-12,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00318,2025-02-13,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00318,2025-02-13,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00318,2025-02-13,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00319,2025-02-15,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00319,2025-02-15,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00320,2025-02-16,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00320,2025-02-16,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00320,2025-02-16,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00321,2025-02-17,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00321,2025-02-17,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00322,2025-02-18,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00323,2025-02-19,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00323,2025-02-19,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00323,2025-02-19,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00324,2025-02-20,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00325,2025-02-22,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00325,2025-02-22,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00325,2025-02-22,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00326,2025-02-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00326,2025-02-23,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00326,2025-02-23,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00327,2025-02-24,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00327,2025-02-24,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00327,2025-02-24,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00328,2025-02-25,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00328,2025-02-25,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00328,2025-02-25,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00329,2025-02-26,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00329,2025-02-26,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00329,2025-02-26,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00330,2025-02-28,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00331,2025-03-01,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00331,2025-03-01,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00331,2025-03-01,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00332,2025-03-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00332,2025-03-02,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00332,2025-03-02,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00333,2025-03-03,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00333,2025-03-03,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00333,2025-03-03,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00334,2025-03-04,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00334,2025-03-04,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00334,2025-03-04,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00335,2025-03-05,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00335,2025-03-05,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00336,2025-03-06,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00336,2025-03-06,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00336,2025-03-06,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00337,2025-03-07,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00337,2025-03-07,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00337,2025-03-07,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00338,2025-03-08,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00338,2025-03-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00338,2025-03-08,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00339,2025-03-09,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00339,2025-03-09,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00340,2025-03-10,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00340,2025-03-10,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00340,2025-03-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00341,2025-03-11,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00342,2025-03-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00342,2025-03-12,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00342,2025-03-12,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00343,2025-03-13,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00343,2025-03-13,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00344,2025-03-15,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00345,2025-03-16,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00346,2025-03-17,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00346,2025-03-17,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00347,2025-03-18,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00347,2025-03-18,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00348,2025-03-19,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00348,2025-03-19,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00349,2025-03-20,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00350,2025-03-21,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00350,2025-03-21,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00350,2025-03-21,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00351,2025-03-22,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00351,2025-03-22,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00352,2025-03-23,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00352,2025-03-23,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00353,2025-03-24,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00354,2025-03-25,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00354,2025-03-25,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00355,2025-03-26,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00356,2025-03-28,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00357,2025-04-01,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00358,2025-04-02,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00359,2025-04-03,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00360,2025-04-05,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00360,2025-04-05,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00361,2025-04-06,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00361,2025-04-06,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00362,2025-04-07,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00362,2025-04-07,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00363,2025-04-09,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00364,2025-04-10,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00365,2025-04-11,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00365,2025-04-11,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00366,2025-04-13,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00366,2025-04-13,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00366,2025-04-13,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00367,2025-04-14,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00368,2025-04-15,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00368,2025-04-15,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00368,2025-04-15,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00369,2025-04-17,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00369,2025-04-17,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00369,2025-04-17,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00370,2025-04-18,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00370,2025-04-18,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00371,2025-04-19,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00371,2025-04-19,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00371,2025-04-19,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00372,2025-04-21,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00372,2025-04-21,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00373,2025-04-22,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00373,2025-04-22,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00373,2025-04-22,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00374,2025-04-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00374,2025-04-23,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00375,2025-04-25,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00375,2025-04-25,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00376,2025-04-26,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00377,2025-04-28,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00377,2025-04-28,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00378,2025-05-01,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00379,2025-05-02,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00379,2025-05-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00380,2025-05-03,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00380,2025-05-03,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00381,2025-05-04,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00381,2025-05-04,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00382,2025-05-05,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00383,2025-05-06,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00383,2025-05-06,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00383,2025-05-06,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00384,2025-05-07,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00385,2025-05-08,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00385,2025-05-08,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00386,2025-05-09,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00387,2025-05-10,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00387,2025-05-10,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00388,2025-05-11,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00389,2025-05-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00390,2025-05-13,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00390,2025-05-13,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00391,2025-05-15,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00392,2025-05-16,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00393,2025-05-17,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00393,2025-05-17,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00393,2025-05-17,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00394,2025-05-18,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00395,2025-05-19,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00396,2025-05-20,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00397,2025-05-21,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00397,2025-05-21,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00397,2025-05-21,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00398,2025-05-22,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00398,2025-05-22,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00398,2025-05-22,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00399,2025-05-23,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00400,2025-05-24,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00400,2025-05-24,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00400,2025-05-24,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00401,2025-05-25,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00402,2025-05-26,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00402,2025-05-26,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00403,2025-05-28,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00404,2025-06-01,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00404,2025-06-01,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00404,2025-06-01,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00405,2025-06-02,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00406,2025-06-04,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00407,2025-06-05,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00407,2025-06-05,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00407,2025-06-05,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00408,2025-06-07,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00408,2025-06-07,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00408,2025-06-07,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00409,2025-06-08,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00410,2025-06-10,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00411,2025-06-11,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00411,2025-06-11,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00411,2025-06-11,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00412,2025-06-13,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00412,2025-06-13,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00413,2025-06-14,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00413,2025-06-14,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00413,2025-06-14,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00414,2025-06-16,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00414,2025-06-16,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00414,2025-06-16,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00415,2025-06-17,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00415,2025-06-17,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00416,2025-06-19,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00416,2025-06-19,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00417,2025-06-20,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00417,2025-06-20,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00418,2025-06-22,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00418,2025-06-22,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00419,2025-06-23,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00420,2025-06-25,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00420,2025-06-25,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00420,2025-06-25,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00421,2025-06-26,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00422,2025-06-28,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00422,2025-06-28,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00422,2025-06-28,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00423,2025-07-01,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00423,2025-07-01,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00423,2025-07-01,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00424,2025-07-01,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00425,2025-07-02,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00426,2025-07-03,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00426,2025-07-03,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00427,2025-07-03,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00427,2025-07-03,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00428,2025-07-04,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00428,2025-07-04,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00429,2025-07-05,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00429,2025-07-05,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00430,2025-07-06,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00431,2025-07-06,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00432,2025-07-07,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00432,2025-07-07,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00432,2025-07-07,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00433,2025-07-08,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00433,2025-07-08,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00433,2025-07-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00434,2025-07-09,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00434,2025-07-09,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00435,2025-07-09,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00435,2025-07-09,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00436,2025-07-10,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00436,2025-07-10,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00436,2025-07-10,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00437,2025-07-11,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00437,2025-07-11,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00438,2025-07-11,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00438,2025-07-11,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00439,2025-07-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00440,2025-07-13,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00441,2025-07-14,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00442,2025-07-14,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00443,2025-07-15,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00444,2025-07-16,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00444,2025-07-16,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00445,2025-07-17,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00446,2025-07-17,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00446,2025-07-17,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00447,2025-07-18,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00448,2025-07-19,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00449,2025-07-19,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00449,2025-07-19,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00450,2025-07-20,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00450,2025-07-20,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00450,2025-07-20,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00451,2025-07-21,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00452,2025-07-22,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00452,2025-07-22,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00453,2025-07-22,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00454,2025-07-23,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00454,2025-07-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00454,2025-07-23,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00455,2025-07-24,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00456,2025-07-25,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00457,2025-07-25,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00457,2025-07-25,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00457,2025-07-25,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00458,2025-07-26,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00458,2025-07-26,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00459,2025-07-27,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00459,2025-07-27,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00459,2025-07-27,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00460,2025-07-28,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00460,2025-07-28,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00461,2025-08-01,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00461,2025-08-01,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00462,2025-08-02,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00462,2025-08-02,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00463,2025-08-04,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00464,2025-08-05,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00464,2025-08-05,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00464,2025-08-05,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00465,2025-08-07,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00465,2025-08-07,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00465,2025-08-07,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00466,2025-08-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00466,2025-08-08,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00467,2025-08-10,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00467,2025-08-10,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00467,2025-08-10,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00468,2025-08-12,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00469,2025-08-13,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00470,2025-08-15,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00471,2025-08-16,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00472,2025-08-18,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00473,2025-08-20,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00474,2025-08-21,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00474,2025-08-21,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00474,2025-08-21,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00475,2025-08-23,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00475,2025-08-23,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00475,2025-08-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00476,2025-08-24,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00476,2025-08-24,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00476,2025-08-24,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00477,2025-08-26,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00477,2025-08-26,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00478,2025-08-28,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00478,2025-08-28,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00479,2025-09-01,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00480,2025-09-02,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00480,2025-09-02,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00481,2025-09-03,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00482,2025-09-04,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00482,2025-09-04,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00482,2025-09-04,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00483,2025-09-05,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00483,2025-09-05,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00483,2025-09-05,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00484,2025-09-06,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00484,2025-09-06,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00485,2025-09-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00485,2025-09-08,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00485,2025-09-08,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00486,2025-09-09,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00487,2025-09-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00487,2025-09-10,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00487,2025-09-10,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00488,2025-09-11,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00489,2025-09-12,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00489,2025-09-12,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00490,2025-09-13,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00490,2025-09-13,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00491,2025-09-15,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00491,2025-09-15,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00492,2025-09-16,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00492,2025-09-16,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00492,2025-09-16,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00493,2025-09-17,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00493,2025-09-17,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00493,2025-09-17,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00494,2025-09-18,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00494,2025-09-18,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00495,2025-09-19,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00495,2025-09-19,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00496,2025-09-20,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00497,2025-09-22,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00498,2025-09-23,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00498,2025-09-23,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00499,2025-09-24,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00499,2025-09-24,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00499,2025-09-24,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00500,2025-09-25,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00500,2025-09-25,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00501,2025-09-26,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00501,2025-09-26,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00501,2025-09-26,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00502,2025-09-28,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00503,2025-10-01,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00503,2025-10-01,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00504,2025-10-02,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00505,2025-10-03,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00505,2025-10-03,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00506,2025-10-04,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00507,2025-10-05,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00508,2025-10-07,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00509,2025-10-08,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00509,2025-10-08,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00509,2025-10-08,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00510,2025-10-09,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00511,2025-10-10,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00511,2025-10-10,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00511,2025-10-10,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00512,2025-10-12,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00512,2025-10-12,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00513,2025-10-13,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00513,2025-10-13,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00514,2025-10-14,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00514,2025-10-14,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00514,2025-10-14,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00515,2025-10-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00515,2025-10-15,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00516,2025-10-16,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00516,2025-10-16,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00517,2025-10-18,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00518,2025-10-19,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00518,2025-10-19,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00518,2025-10-19,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00519,2025-10-20,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00519,2025-10-20,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00519,2025-10-20,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00520,2025-10-21,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00520,2025-10-21,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00520,2025-10-21,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00521,2025-10-23,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00522,2025-10-24,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00523,2025-10-25,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00523,2025-10-25,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00523,2025-10-25,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00524,2025-10-26,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00524,2025-10-26,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00524,2025-10-26,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00525,2025-10-28,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00525,2025-10-28,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00525,2025-10-28,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00526,2025-11-01,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00526,2025-11-01,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00526,2025-11-01,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00527,2025-11-02,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00528,2025-11-03,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00528,2025-11-03,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00529,2025-11-04,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00530,2025-11-06,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00531,2025-11-07,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00531,2025-11-07,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00531,2025-11-07,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00532,2025-11-08,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00532,2025-11-08,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00532,2025-11-08,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00533,2025-11-10,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00534,2025-11-11,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00534,2025-11-11,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00534,2025-11-11,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00535,2025-11-12,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00535,2025-11-12,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00535,2025-11-12,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00536,2025-11-13,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00537,2025-11-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00537,2025-11-15,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00538,2025-11-16,Produto,Acessórios,Coleira Ajustável,4,32.50
+DEMO-00538,2025-11-16,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00538,2025-11-16,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00539,2025-11-17,Produto,Acessórios,Brinquedo Mordedor,1,23.00
+DEMO-00540,2025-11-19,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00540,2025-11-19,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00541,2025-11-20,Produto,Alimentação,Ração Cães 3 Kg,4,68.90
+DEMO-00542,2025-11-21,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00542,2025-11-21,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00543,2025-11-22,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00543,2025-11-22,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00544,2025-11-24,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00545,2025-11-25,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00545,2025-11-25,Produto,Acessórios,Brinquedo Mordedor,2,23.00
+DEMO-00545,2025-11-25,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00546,2025-11-26,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00546,2025-11-26,Produto,Alimentação,Petisco Biscoito,2,16.90
+DEMO-00546,2025-11-26,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00547,2025-11-28,Produto,Acessórios,Coleira Ajustável,3,32.50
+DEMO-00547,2025-11-28,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00548,2025-12-01,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00548,2025-12-01,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00548,2025-12-01,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00549,2025-12-01,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00550,2025-12-02,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00550,2025-12-02,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00551,2025-12-03,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00551,2025-12-03,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00552,2025-12-04,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00553,2025-12-04,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00554,2025-12-05,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00555,2025-12-06,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00555,2025-12-06,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00555,2025-12-06,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00556,2025-12-07,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00556,2025-12-07,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00556,2025-12-07,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00557,2025-12-08,Produto,Alimentação,Ração Cães 3 Kg,2,68.90
+DEMO-00557,2025-12-08,Produto,Alimentação,Sachê Gatos,4,6.50
+DEMO-00558,2025-12-08,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00559,2025-12-09,Produto,Acessórios,Coleira Ajustável,1,32.50
+DEMO-00560,2025-12-10,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00560,2025-12-10,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00560,2025-12-10,Produto,Alimentação,Ração Cães 3 Kg,3,68.90
+DEMO-00561,2025-12-11,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00561,2025-12-11,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00562,2025-12-12,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00562,2025-12-12,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00563,2025-12-12,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00563,2025-12-12,Produto,Higiene,Tapete Higiênico,2,42.90
+DEMO-00564,2025-12-13,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00565,2025-12-14,Produto,Acessórios,Coleira Ajustável,2,32.50
+DEMO-00565,2025-12-14,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00566,2025-12-15,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00566,2025-12-15,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00567,2025-12-16,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00567,2025-12-16,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00567,2025-12-16,Produto,Alimentação,Sachê Gatos,2,6.50
+DEMO-00568,2025-12-16,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00568,2025-12-16,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00569,2025-12-17,Produto,Alimentação,Sachê Gatos,1,6.50
+DEMO-00569,2025-12-17,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00570,2025-12-18,Produto,Higiene,Tapete Higiênico,4,42.90
+DEMO-00571,2025-12-19,Produto,Higiene,Tapete Higiênico,3,42.90
+DEMO-00571,2025-12-19,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00572,2025-12-20,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00573,2025-12-20,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00574,2025-12-21,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00574,2025-12-21,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00574,2025-12-21,Produto,Alimentação,Sachê Gatos,3,6.50
+DEMO-00575,2025-12-22,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00575,2025-12-22,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00576,2025-12-23,Serviço,Banho E Tosa,Tosa Completa,1,76.00
+DEMO-00576,2025-12-23,Produto,Alimentação,Petisco Biscoito,4,16.90
+DEMO-00576,2025-12-23,Produto,Acessórios,Brinquedo Mordedor,3,23.00
+DEMO-00577,2025-12-24,Produto,Alimentação,Petisco Biscoito,3,16.90
+DEMO-00578,2025-12-24,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00578,2025-12-24,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00579,2025-12-25,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00580,2025-12-26,Serviço,Banho E Tosa,Banho Pequeno Porte,1,55.00
+DEMO-00580,2025-12-26,Produto,Alimentação,Petisco Biscoito,1,16.90
+DEMO-00580,2025-12-26,Serviço,Banho E Tosa,Corte De Unhas,1,20.00
+DEMO-00581,2025-12-27,Produto,Alimentação,Ração Cães 3 Kg,1,68.90
+DEMO-00582,2025-12-28,Produto,Acessórios,Brinquedo Mordedor,4,23.00
+DEMO-00582,2025-12-28,Produto,Higiene,Tapete Higiênico,1,42.90
+DEMO-00582,2025-12-28,Produto,Acessórios,Coleira Ajustável,4,32.50
